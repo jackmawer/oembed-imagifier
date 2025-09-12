@@ -15,7 +15,7 @@
   "dependencies": {
     "@cloudflare/vitest-pool-workers": "^0.6.4",
     "@cloudflare/workers-types": "^4.20250129.0",
-    "hono": "^4.6.20",
+    "hono": "^4.9.7",
     "typescript": "^5.5.2",
     "vitest": "2.1.8",
     "wrangler": "^3.103.2"
